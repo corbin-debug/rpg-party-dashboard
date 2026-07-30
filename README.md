@@ -1,6 +1,10 @@
 # RPG Party Dashboard
 
-A tiny retro RPG command dashboard for teams, tools, and side quests.
+A productive, entertaining, nostalgic command center for tools, teams, AI workers, and side quests.
+
+[Live demo](https://corbin-debug.github.io/rpg-party-dashboard/) | [Source](https://github.com/corbin-debug/rpg-party-dashboard)
+
+![RPG Party Dashboard social preview](assets/social-preview.png)
 
 ![RPG Party Dashboard screenshot](assets/screenshot.png)
 
@@ -8,20 +12,31 @@ A tiny retro RPG command dashboard for teams, tools, and side quests.
 
 ## What It Is
 
-RPG Party Dashboard is a static browser dashboard with a game-party roster, HP bars, active battle glow, tool tiles, and quest cards. It is built with plain HTML, CSS, and JavaScript. No build step. No account. No server required for basic use.
+RPG Party Dashboard is a static browser dashboard with a game-party roster, HP bars, active battle glow, tool tiles, and quest cards. It takes the productivity, entertainment, and nostalgia of a classic JRPG party menu, the kind Final Fantasy fans instantly understand, and points it at modern teams, tools, and AI-agent workflows.
+
+It is built with plain HTML, CSS, and JavaScript. No build step. No account. No server required for basic use.
 
 Use it as a fun home base for:
 
 - personal tools
 - indie projects
+- AI-agent rosters
 - team links
 - streaming setups
 - maker dashboards
 - game-flavored productivity boards
 
+## Why This Exists
+
+Most dashboards look like a spreadsheet got promoted by HR.
+
+This one asks a better question: what if the dashboard you use with your team made AI-agent management productive, fast to understand, and actually fun to look at?
+
+Use the sample data as-is, or swap in your own team, tools, agents, quests, links, and licensed character art.
+
 ## Features
 
-- Retro JRPG layout
+- Final Fantasy-inspired retro JRPG layout
 - Party members with roles, status labels, and HP bars
 - Active members get a glowing aura and crossed-sword badge
 - Configurable tool tiles and quest cards
@@ -72,6 +87,8 @@ The `sprite` field is optional. If it is blank, the dashboard uses the built-in 
 Place character images in `assets/characters/`, then point party members at those files from `dashboard.config.js`.
 
 Important: only commit character art to a public GitHub repo if the asset license allows public redistribution. Many purchased sprite packs allow use in your own project but do not allow uploading the raw art files for everyone else to copy. When in doubt, keep the purchased art local and publish the dashboard with the built-in fallback sprites.
+
+This project is inspired by classic JRPG party-menu patterns. It is not affiliated with, sponsored by, or endorsed by Final Fantasy, Square Enix, or any other game publisher.
 
 Add a tool tile:
 

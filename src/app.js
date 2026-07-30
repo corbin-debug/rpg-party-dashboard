@@ -70,7 +70,7 @@
     return `<article class="party-card ${esc(member.status || "offline")} ${active ? "battle-aura" : ""}">
       ${sprite(member, index)}
       <div class="party-copy">
-        <div class="party-line"><strong>${esc(member.name)}</strong><span>${esc(statusLabel(member.status))} · ${esc(member.role || "Adventurer")}</span></div>
+        <div class="party-line"><strong>${esc(member.name)}</strong><span>${esc(statusLabel(member.status))} | ${esc(member.role || "Adventurer")}</span></div>
         <p>${esc(member.mission || "Standing by")}</p>
         ${contextMeter(member.contextHeadroom ?? member.hp ?? 100)}
       </div>

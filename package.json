@@ -1,7 +1,7 @@
 {
   "name": "rpg-party-dashboard",
   "version": "0.1.0",
-  "description": "A tiny retro RPG command dashboard for teams, tools, and side quests.",
+  "description": "A productive, entertaining, nostalgic RPG command dashboard for tools, teams, AI workers, and side quests.",
   "type": "module",
   "private": false,
   "scripts": {
@@ -10,11 +10,18 @@
   },
   "keywords": [
     "dashboard",
+    "ai-agents",
+    "agent-dashboard",
     "rpg",
     "jrpg",
+    "final-fantasy-inspired",
     "retro",
+    "open-source",
+    "team-dashboard",
+    "ai-agent-management",
+    "nostalgic-ui",
     "productivity",
-    "vanilla-js"
+    "github-pages"
   ],
   "author": "",
   "license": "MIT"
