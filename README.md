@@ -39,6 +39,9 @@ Use the sample data as-is, or swap in your own team, tools, agents, quests, link
 - Final Fantasy-inspired retro JRPG layout
 - Party members with roles, status labels, and HP bars
 - Active members get a glowing aura and crossed-sword badge
+- Working First live order plus Level, Lives, and Name sorting
+- Smooth tile movement when a member enters battle or the roster order changes
+- Fictional battle-cycle button so the static demo can show live reordering
 - Configurable tool tiles and quest cards
 - Zero dependencies
 - Works by opening `index.html`
@@ -71,6 +74,8 @@ Add a party member:
 {
   name: "Design Ranger",
   role: "Ranger",
+  level: 11,
+  lives: 2,
   status: "active",
   contextHeadroom: 74,
   mission: "Polishing the launch page",

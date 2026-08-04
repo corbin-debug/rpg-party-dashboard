@@ -4,12 +4,12 @@ window.RPG_DASHBOARD_CONFIG = {
   eyebrow: "Guild Console",
   refreshLabel: "Static demo",
   party: [
-    { name: "Pixel Captain", role: "Knight", status: "active", contextHeadroom: 82, mission: "Keeping the launch board alive", sprite: "assets/characters/pixel-captain.png" },
-    { name: "Systems Mage", role: "Black Mage", status: "active", contextHeadroom: 68, mission: "Taming the local machine spirits", sprite: "assets/characters/systems-mage.png" },
-    { name: "Growth Bard", role: "Bard", status: "ready", contextHeadroom: 91, mission: "Writing hooks with dangerously high charm", sprite: "assets/characters/growth-bard.png" },
-    { name: "Design Ranger", role: "Ranger", status: "ready", contextHeadroom: 74, mission: "Polishing pixels until they behave", sprite: "assets/characters/design-ranger.png" },
-    { name: "Docs Cleric", role: "White Mage", status: "manual", contextHeadroom: 44, mission: "Healing messy paperwork", sprite: "assets/characters/docs-cleric.png" },
-    { name: "Data Ninja", role: "Ninja", status: "offline", contextHeadroom: 58, mission: "Guarding the spreadsheet dungeon", sprite: "assets/characters/data-knight.png" }
+    { name: "Pixel Captain", role: "Knight", level: 19, lives: 4, status: "active", contextHeadroom: 82, mission: "Keeping the launch board alive", sprite: "assets/characters/pixel-captain.png" },
+    { name: "Systems Mage", role: "Black Mage", level: 14, lives: 3, status: "active", contextHeadroom: 68, mission: "Taming the local machine spirits", sprite: "assets/characters/systems-mage.png" },
+    { name: "Growth Bard", role: "Bard", level: 12, lives: 2, status: "ready", contextHeadroom: 91, mission: "Writing hooks with dangerously high charm", sprite: "assets/characters/growth-bard.png" },
+    { name: "Design Ranger", role: "Ranger", level: 11, lives: 2, status: "ready", contextHeadroom: 74, mission: "Polishing pixels until they behave", sprite: "assets/characters/design-ranger.png" },
+    { name: "Docs Cleric", role: "White Mage", level: 9, lives: 1, status: "manual", contextHeadroom: 44, mission: "Healing messy paperwork", sprite: "assets/characters/docs-cleric.png" },
+    { name: "Data Ninja", role: "Ninja", level: 7, lives: 1, status: "offline", contextHeadroom: 58, mission: "Guarding the spreadsheet dungeon", sprite: "assets/characters/data-knight.png" }
   ],
   tools: [
     { title: "Arcane Console", group: "Core", description: "Main control room for daily work.", status: "ready", href: "#" },

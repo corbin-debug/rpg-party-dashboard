@@ -105,10 +105,18 @@ p { color: var(--muted); line-height: 1.35; }
   display: flex;
   justify-content: space-between;
   gap: 10px;
-  align-items: center;
+  align-items: end;
 }
 
+.party-panel header > div:first-child { display: grid; gap: 4px; }
 .party-panel header b { color: var(--green); font-size: 12px; }
+.party-actions { display: flex; gap: 6px; align-items: end; }
+.party-actions label { display: grid; gap: 3px; }
+.party-actions label span { font-size: 9px; }
+.party-actions select, .party-actions button { min-height: 31px; border: 1px solid rgba(255,255,255,.72); border-radius: 4px; color: var(--ink); background: #041a57; font: 800 10px/1 "Trebuchet MS", sans-serif; }
+.party-actions select { min-width: 114px; padding: 5px 23px 5px 7px; }
+.party-actions button { padding: 5px 8px; cursor: pointer; }
+.party-actions select:focus-visible, .party-actions button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 
 .party-list {
   display: grid;
@@ -127,6 +135,7 @@ p { color: var(--muted); line-height: 1.35; }
   min-height: 92px;
   padding: 8px;
   border-bottom: 2px solid rgba(244, 251, 255, .35);
+  will-change: transform;
 }
 
 .party-card.ready { background: linear-gradient(90deg, rgba(255, 216, 106, .12), transparent 72%); }
@@ -182,7 +191,7 @@ p { color: var(--muted); line-height: 1.35; }
   width: 74px;
   height: 74px;
   object-fit: contain;
-  object-position: center;
+  object-position: center bottom;
   image-rendering: pixelated;
   filter: drop-shadow(3px 3px 0 rgba(0, 10, 62, .68));
 }
@@ -204,6 +213,7 @@ p { color: var(--muted); line-height: 1.35; }
 .party-line { display: flex; gap: 8px; align-items: baseline; justify-content: space-between; }
 .party-line strong { font-size: 15px; }
 .party-line span { color: var(--gold); font-size: 11px; white-space: nowrap; }
+.career-line { display: block; margin-top: 2px; color: #8ff4ff; font-size: 10px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; }
 .party-copy p { font-size: 12px; margin: 3px 0 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 .context-meter { display: grid; grid-template-columns: 28px minmax(0, 1fr) 28px; gap: 6px; align-items: center; margin-top: 6px; }
@@ -257,6 +267,10 @@ p { color: var(--muted); line-height: 1.35; }
   .sprite { width: 64px; height: 64px; transform: scale(.86); transform-origin: center center; }
   .tool-grid, .quest-grid, .hero-stats { grid-template-columns: 1fr; }
   .main-panel, .side-panel { padding: 10px; }
+  .party-panel header { align-items: stretch; flex-direction: column; }
+  .party-actions { justify-content: space-between; }
+  .party-actions label { flex: 1; }
+  .party-actions select { width: 100%; }
 }
 
 @media (prefers-reduced-motion: reduce) {
