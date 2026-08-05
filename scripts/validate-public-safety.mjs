@@ -33,8 +33,9 @@ const files = (await walk(root)).filter((file) => !/package-lock\.json$/i.test(f
 const hits = [];
 for (const file of files) {
   const text = await fs.readFile(file, "utf8").catch(() => "");
+  const scanText = text.replace(/data-cf-beacon\s*=\s*'\{\s*"token"\s*:\s*"[a-f0-9]{32}"\s*\}'/gi, "data-cf-beacon=PUBLIC_CLOUDFLARE_SITE_ID");
   for (const pattern of forbidden) {
-    if (pattern.test(text)) hits.push({ file: path.relative(root, file), pattern: String(pattern) });
+    if (pattern.test(scanText)) hits.push({ file: path.relative(root, file), pattern: String(pattern) });
   }
 }
 

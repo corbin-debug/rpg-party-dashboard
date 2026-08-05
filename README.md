@@ -47,6 +47,7 @@ Use the sample data as-is, or swap in your own team, tools, agents, quests, link
 - Works by opening `index.html`
 - Optional local server with `npm start`
 - Public-safe sample data only
+- Privacy-first Cloudflare Web Analytics with no analytics cookies
 
 ## Quick Start
 
@@ -117,6 +118,8 @@ Add a tool tile:
 ## Public Safety
 
 This repo ships with fictional sample data. It does not include private URLs, auth data, browser session data, local machine paths, client data, or business automation.
+
+The live demo uses Cloudflare Web Analytics to count page views and visits without advertising profiles or analytics cookies. The site-beacon ID embedded in `index.html` is public by design and is not an account login key.
 
 Run the safety check:
 

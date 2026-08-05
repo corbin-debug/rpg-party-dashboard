@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.1.1 - 2026-08-05
+
+### Added
+
+- Privacy-first Cloudflare Web Analytics for real live-demo page views and visits.
+- A versioned ready-to-run ZIP release asset so GitHub can report measurable downloads.
+
+### Privacy
+
+- No advertising profiles or marketing pixels.
+- No analytics cookies.
+- The Cloudflare site beacon is public by design and contains no account login value.
+
 ## 1.1.0 - 2026-08-04
 
 ### Added
