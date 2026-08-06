@@ -1,11 +1,12 @@
 {
   "name": "rpg-party-dashboard",
-  "version": "1.1.1",
-  "description": "A productive, entertaining, nostalgic RPG command dashboard for tools, teams, AI workers, and side quests.",
+  "version": "1.2.0",
+  "description": "Turn AI workers, tools, and tasks into an RPG party you can understand at a glance.",
   "type": "module",
   "private": false,
   "scripts": {
     "start": "node scripts/serve.mjs",
+    "preset": "node scripts/use-example.mjs",
     "test": "node scripts/validate-public-safety.mjs"
   },
   "keywords": [

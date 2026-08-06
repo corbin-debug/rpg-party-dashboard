@@ -44,4 +44,11 @@ if (hits.length) {
   process.exit(1);
 }
 
-console.log(JSON.stringify({ ok: true, checkedFiles: files.length }, null, 2));
+const indexHtml = await fs.readFile(path.join(root, "index.html"), "utf8");
+const analyticsBeaconCount = (indexHtml.match(/static\.cloudflareinsights\.com\/beacon\.min\.js/g) || []).length;
+if (analyticsBeaconCount !== 1) {
+  console.error(JSON.stringify({ ok: false, issue: "Expected exactly one Cloudflare Web Analytics script.", analyticsBeaconCount }, null, 2));
+  process.exit(1);
+}
+
+console.log(JSON.stringify({ ok: true, checkedFiles: files.length, analyticsBeaconCount }, null, 2));

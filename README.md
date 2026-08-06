@@ -1,75 +1,84 @@
 # RPG Party Dashboard
 
-A productive, entertaining, nostalgic command center for tools, teams, AI workers, and side quests.
+> Turn AI workers, tools, and tasks into an RPG party you can understand at a glance.
 
-[Live demo](https://corbin-debug.github.io/rpg-party-dashboard/) | [Source](https://github.com/corbin-debug/rpg-party-dashboard)
+See who is working, who needs attention, and which conversations are running low on context. Customize one JavaScript file, open the dashboard, and get back to the real work.
 
-![RPG Party Dashboard social preview](assets/social-preview.png)
+[Try the live demo](https://corbin-debug.github.io/rpg-party-dashboard/) | [Use this template](https://github.com/corbin-debug/rpg-party-dashboard/generate) | [Download the latest release](https://github.com/corbin-debug/rpg-party-dashboard/releases/latest)
 
-![RPG Party Dashboard screenshot](assets/screenshot.png)
+No account. No dependencies. No build step. Plain HTML, CSS, and JavaScript.
 
 ![RPG Party Dashboard demo](assets/demo.gif)
 
-## What It Is
+## Start In Three Minutes
 
-RPG Party Dashboard is a static browser dashboard with a game-party roster, HP bars, active battle glow, tool tiles, and quest cards. It takes the productivity, entertainment, and nostalgia of a classic JRPG party menu, the kind Final Fantasy fans instantly understand, and points it at modern teams, tools, and AI-agent workflows.
+### 1. Get your own copy
 
-It is built with plain HTML, CSS, and JavaScript. No build step. No account. No server required for basic use.
+Click **Use this template** above, or download the latest release and unzip it.
 
-Use it as a fun home base for:
+### 2. Pick a starter party
 
-- personal tools
-- indie projects
-- AI-agent rosters
-- team links
-- streaming setups
-- maker dashboards
-- game-flavored productivity boards
+If Node.js is installed, load the example closest to your setup:
 
-## Why This Exists
+```bash
+npm run preset -- opencode
+npm run preset -- codex
+npm run preset -- claude-code
+```
 
-Most dashboards look like a spreadsheet got promoted by HR.
+No Node.js? Copy the matching `dashboard.config.js` from `examples/` over the one in the project root.
 
-This one asks a better question: what if the dashboard you use with your team made AI-agent management productive, fast to understand, and actually fun to look at?
+### 3. Make it yours
 
-Use the sample data as-is, or swap in your own team, tools, agents, quests, links, and licensed character art.
+Edit names, missions, links, and status values in `dashboard.config.js`, then open `index.html`.
 
-## Features
-
-- Final Fantasy-inspired retro JRPG layout
-- Party members with roles, status labels, and HP bars
-- Active members get a glowing aura and crossed-sword badge
-- Working First live order plus Level, Lives, and Name sorting
-- Smooth tile movement when a member enters battle or the roster order changes
-- Fictional battle-cycle button so the static demo can show live reordering
-- Configurable tool tiles and quest cards
-- Zero dependencies
-- Works by opening `index.html`
-- Optional local server with `npm start`
-- Public-safe sample data only
-- Privacy-first Cloudflare Web Analytics with no analytics cookies
-
-## Quick Start
-
-Open `index.html` in a browser.
-
-Or run the tiny local server:
+For the optional local server:
 
 ```bash
 npm start
 ```
 
-Then open:
+Then open `http://127.0.0.1:4177`.
 
-```text
-http://127.0.0.1:4177
-```
+## What You Get
 
-## Customize
+- One-screen party roster for AI workers, teammates, or tools
+- HP bars for context headroom and rebirth timing
+- Clear active, ready, manual, and offline states
+- Working First, Level, Lives, and Name sorting
+- Active battle glow and smooth roster movement
+- Tool launch tiles and quest progress cards
+- Ready-made OpenCode, Codex, and Claude Code starter examples
+- Public-safe fictional sample data
+- Zero runtime dependencies
+
+## Starter Examples
+
+The included examples give you useful labels and structure without making fake integration claims:
+
+- **OpenCode:** manager, systems worker, research scout, and QA worker
+- **Codex:** lead coding session, repo scout, test runner, and reviewer
+- **Claude Code:** lead session, explore agent, test agent, and review agent
+
+These are static starter configurations. They do not automatically read another application's activity. Update `dashboard.config.js` manually, or connect it to your own local receipts and status data.
+
+See [`examples/README.md`](examples/README.md) for details.
+
+## Why This Exists
+
+Most dashboards look like a spreadsheet got promoted by HR.
+
+RPG Party Dashboard borrows the fast visual language of a classic JRPG party menu and applies it to modern AI-assisted work. Instead of digging through chat tabs, status logs, and half-finished tasks, you get one roster that answers:
+
+- Who is working now?
+- What is each worker doing?
+- Who needs a human decision?
+- Which conversation needs a fresh start?
+- Which tools and quests matter next?
+
+## Customize Your Party
 
 Edit `dashboard.config.js`.
-
-Add a party member:
 
 ```js
 {
@@ -84,17 +93,16 @@ Add a party member:
 }
 ```
 
-The `sprite` field is optional. If it is blank, the dashboard uses the built-in CSS pixel character. If it points to a local image, the dashboard uses that sprite instead.
+The `sprite` field is optional. Leave it blank to use the built-in CSS pixel character, or point it at a local image.
 
-`contextHeadroom` powers the visible HP bar. In this dashboard, HP means Headroom Points: higher means the worker still has room to think; lower means the thread should be reborn into a fresh chat soon. This is sample data in the static demo, but you can wire it to any local agent/tool receipt that tracks conversation size.
+`contextHeadroom` powers the HP bar. Higher means the conversation still has room to think. Lower means it is time to move the work into a fresh chat.
 
-## Character Art
+Available status values:
 
-Place character images in `assets/characters/`, then point party members at those files from `dashboard.config.js`.
-
-Important: only commit character art to a public GitHub repo if the asset license allows public redistribution. Many purchased sprite packs allow use in your own project but do not allow uploading the raw art files for everyone else to copy. When in doubt, keep the purchased art local and publish the dashboard with the built-in fallback sprites.
-
-This project is inspired by classic JRPG party-menu patterns. It is not affiliated with, sponsored by, or endorsed by Final Fantasy, Square Enix, or any other game publisher.
+- `active`: in battle now
+- `ready`: available
+- `manual`: human action needed
+- `offline`: not running or not configured
 
 Add a tool tile:
 
@@ -108,20 +116,21 @@ Add a tool tile:
 }
 ```
 
-## Status Labels
+## Character Art
 
-- `active` means in battle now
-- `ready` means available
-- `manual` means human action needed
-- `offline` means not running or not configured
+Place character images in `assets/characters/`, then point party members at those files from `dashboard.config.js`.
+
+Only publish character art when its license allows public redistribution. When in doubt, keep purchased art local and use the built-in fallback sprites in the public repository.
+
+This project is inspired by classic JRPG party-menu patterns. It is not affiliated with, sponsored by, or endorsed by Final Fantasy, Square Enix, or any other game publisher.
 
 ## Public Safety
 
-This repo ships with fictional sample data. It does not include private URLs, auth data, browser session data, local machine paths, client data, or business automation.
+This repository ships with fictional sample data. It does not include private URLs, account access data, browser sessions, local machine paths, client data, or business automation.
 
-The live demo uses Cloudflare Web Analytics to count page views and visits without advertising profiles or analytics cookies. The site-beacon ID embedded in `index.html` is public by design and is not an account login key.
+The live demo uses Cloudflare Web Analytics to count visits without advertising profiles or analytics cookies.
 
-Run the safety check:
+Run the public-safety check:
 
 ```bash
 npm test

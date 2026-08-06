@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.2.0 - 2026-08-05
+
+### Added
+
+- A three-minute setup path at the top of the README.
+- Ready-made static starter configurations for OpenCode, Codex, and Claude Code.
+- A small preset command that copies a selected starter into `dashboard.config.js`.
+- A direct Use This Template path for faster setup.
+
+### Improved
+
+- The opening promise now explains the practical value before the artwork.
+- Setup and customization instructions are shorter, clearer, and closer to the top.
+- Public page descriptions now focus on worker status, human attention, and context headroom.
+
+### Fixed
+
+- Removed a duplicate Cloudflare Web Analytics script from the local public page source.
+
 ## 1.1.1 - 2026-08-05
 
 ### Added
