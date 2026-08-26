@@ -1,7 +1,7 @@
 {
   "name": "rpg-party-dashboard",
-  "version": "1.2.0",
-  "description": "Turn AI workers, tools, and tasks into an RPG party you can understand at a glance.",
+  "version": "2.0.0",
+  "description": "Run AI workers, missions, tools, and human decisions from a local-first RPG command center.",
   "type": "module",
   "private": false,
   "scripts": {

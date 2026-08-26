@@ -1,5 +1,28 @@
 # Changelog
 
+## 2.0.0 - 2026-08-25
+
+### Added
+
+- A full visual command center with party search, status filters, command focus, active battles, a human-attention queue, event history, quests, and connected-tool commands.
+- Clickable member and quest detail drawers.
+- Browser-local member recruiting, editing, removal, and party ordering.
+- JSON import/export and a two-step reset.
+- Level, lives, and career XP fields with user-defined scoring.
+- Keyboard controls, focus containment, accessible control names, responsive phone layouts, and reduced-motion support.
+
+### Improved
+
+- Long party names now wrap and resize instead of disappearing behind an ellipsis.
+- Existing OpenCode, Codex, and Claude Code presets remain compatible through an automatic legacy-config adapter.
+- The default sample now demonstrates missions, useful outputs, next actions, source freshness, and human review states.
+
+### Privacy
+
+- All editing and persistence stay inside the browser.
+- Import and export operate on local JSON files only.
+- The public demo still contains fictional sample data and no private worker, account, client, or machine information.
+
 ## 1.2.0 - 2026-08-05
 
 ### Added

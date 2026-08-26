@@ -3,5 +3,6 @@ node_modules/
 Thumbs.db
 *.log
 dist/
+prototype-v3-snes/
 .env
 .env.*
