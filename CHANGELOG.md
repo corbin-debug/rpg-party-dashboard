@@ -1,5 +1,24 @@
 # Changelog
 
+## 2.0.1 - 2026-08-26
+
+### Added
+
+- A permanent public-demo notice with direct Tour, Use This Template, and Download actions.
+- A replayable five-step guided tour over the real dashboard interface.
+- GitHub contributor, security, issue, pull-request, and roadmap files.
+
+### Improved
+
+- Restored Open Graph and X/Twitter social preview metadata.
+- Clarified the difference between the fictional public demo and an optional local live connection.
+- Strengthened the README first screen with release, license, dependency, Pages, and safety badges.
+
+### Privacy
+
+- The public tour explicitly states that the sample crew is fictional and disconnected from private employee and client data.
+- No account, cloud backend, or private status feed was added.
+
 ## 2.0.0 - 2026-08-25
 
 ### Added

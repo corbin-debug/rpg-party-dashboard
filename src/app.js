@@ -2,6 +2,40 @@
   "use strict";
 
   const STORAGE_KEY = "rpg-party-dashboard-v2-local";
+  const TOUR_STORAGE_KEY = "rpg-party-dashboard-v2-tour-seen";
+  const GITHUB_URL = "https://github.com/corbin-debug/rpg-party-dashboard";
+  const TOUR_STEPS = [
+    {
+      kicker: "Public demo",
+      title: "This crew is fictional on purpose",
+      copy: "Explore every control safely. This page is not connected to OpenCode, private employees, client data, or a cloud account.",
+      target: ".top-command"
+    },
+    {
+      kicker: "Step 1 of 4",
+      title: "Read the battlefield in one glance",
+      copy: "The signal strip shows active battles, human decisions, stale sources, and ready tools before you dig into details.",
+      target: ".attention-strip"
+    },
+    {
+      kicker: "Step 2 of 4",
+      title: "Handle the human command queue",
+      copy: "Needs You collects decisions, stale work, and disconnected sources instead of hiding them across a pile of chat tabs.",
+      target: ".needs-board"
+    },
+    {
+      kicker: "Step 3 of 4",
+      title: "Inspect the complete mission",
+      copy: "Each member shows the mission, phase, latest useful output, next command, source health, and conversation headroom.",
+      target: ".command-focus"
+    },
+    {
+      kicker: "Step 4 of 4",
+      title: "Make the party yours",
+      copy: "Recruit and edit members in the browser, import a starter preset, or export your local configuration as JSON.",
+      target: ".top-actions"
+    }
+  ];
   const defaults = clone(window.RPG_DASHBOARD_V2_CONFIG || adaptLegacyConfig(window.RPG_DASHBOARD_CONFIG));
   const app = document.getElementById("app");
   const state = {
@@ -12,13 +46,21 @@
     drawer: null,
     editorMemberId: null,
     lastFocus: null,
-    resetArmed: false
+    resetArmed: false,
+    tourOpen: new URLSearchParams(window.location.search).get("tour") !== "0" && !readLocalFlag(TOUR_STORAGE_KEY),
+    tourStep: 0
   };
+  let lastTourTarget = "";
+  let announceTimer = 0;
 
   state.selectedMemberId = state.config.party?.[0]?.id || "";
 
   function clone(value) {
     return JSON.parse(JSON.stringify(value || {}));
+  }
+
+  function readLocalFlag(key) {
+    try { return localStorage.getItem(key) === "1"; } catch { return false; }
   }
 
   function adaptLegacyConfig(value) {
@@ -189,8 +231,14 @@
   function announce(message) {
     const region = document.getElementById("status-message");
     if (!region) return;
+    window.clearTimeout(announceTimer);
     region.textContent = "";
-    window.setTimeout(() => { region.textContent = message; }, 20);
+    window.setTimeout(() => {
+      region.textContent = message;
+      announceTimer = window.setTimeout(() => {
+        if (region.textContent === message) region.textContent = "";
+      }, 2400);
+    }, 20);
   }
 
   function statusInfo(status) {
@@ -263,6 +311,13 @@
     return `<button class="attention-command tone-${tone} ${state.filter === filter ? "is-active" : ""}" type="button" data-action="set-filter" data-filter="${filter}">
       <strong>${count}</strong><span>${esc(label)}</span>
     </button>`;
+  }
+
+  function renderDemoRibbon() {
+    return `<section class="public-demo-bar" aria-label="Public demo notice">
+      <div><strong>PUBLIC DEMO</strong><span>Fictional sample crew. Not connected to OpenCode or private employee data.</span></div>
+      <nav aria-label="Public demo actions"><button type="button" data-action="open-tour">Take the 60-second tour</button><a href="${GITHUB_URL}/generate">Use this template</a><a href="${GITHUB_URL}/releases/latest">Download V2</a></nav>
+    </section>`;
   }
 
   function renderHeader() {
@@ -507,10 +562,47 @@
     return "";
   }
 
+  function renderTour() {
+    if (!state.tourOpen) return "";
+    const step = TOUR_STEPS[state.tourStep] || TOUR_STEPS[0];
+    const finalStep = state.tourStep === TOUR_STEPS.length - 1;
+    return `<aside class="demo-tour-panel" role="dialog" aria-labelledby="demo-tour-title" aria-describedby="demo-tour-copy" tabindex="-1">
+      <button class="tour-close" type="button" data-action="close-tour" aria-label="Close public demo tour">×</button>
+      <span>${esc(step.kicker)} <i>${state.tourStep + 1}/${TOUR_STEPS.length}</i></span>
+      <h2 id="demo-tour-title">${esc(step.title)}</h2>
+      <p id="demo-tour-copy">${esc(step.copy)}</p>
+      <div class="tour-progress" aria-label="Tour progress">${TOUR_STEPS.map((_, index) => `<i class="${index === state.tourStep ? "is-current" : index < state.tourStep ? "is-complete" : ""}"></i>`).join("")}</div>
+      <footer>${state.tourStep > 0 ? `<button type="button" data-action="tour-back">Back</button>` : `<button type="button" data-action="close-tour">Explore myself</button>`}<button class="primary-command" type="button" data-action="tour-next">${finalStep ? "Finish tour" : state.tourStep === 0 ? "Start tour" : "Next"}</button></footer>
+    </aside>`;
+  }
+
+  function closeTour(message) {
+    state.tourOpen = false;
+    state.tourStep = 0;
+    lastTourTarget = "";
+    try { localStorage.setItem(TOUR_STORAGE_KEY, "1"); } catch {}
+    render();
+    document.querySelector('[data-action="open-tour"]')?.focus();
+    announce(message || "Public demo tour closed. Use Tour to replay it anytime.");
+  }
+
+  function syncTourTarget() {
+    document.querySelectorAll(".tour-highlight").forEach((element) => element.classList.remove("tour-highlight"));
+    if (!state.tourOpen) return;
+    const selector = TOUR_STEPS[state.tourStep]?.target || "";
+    const target = selector ? document.querySelector(selector) : null;
+    if (!target) return;
+    target.classList.add("tour-highlight");
+    if (selector !== lastTourTarget) {
+      lastTourTarget = selector;
+      target.scrollIntoView({ block: "center", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    }
+  }
+
   function render() {
     const focusedId = document.activeElement?.id || "";
     const searchPosition = focusedId === "dashboard-search" ? document.activeElement.selectionStart : null;
-    app.innerHTML = `${renderHeader()}<div class="dashboard-layout">${renderParty()}${renderStage()}</div>${renderOverlay()}<div id="status-message" class="sr-status" role="status" aria-live="polite"></div>`;
+    app.innerHTML = `${renderDemoRibbon()}${renderHeader()}<div class="dashboard-layout">${renderParty()}${renderStage()}</div>${renderOverlay()}${renderTour()}<div id="status-message" class="sr-status" role="status" aria-live="polite"></div>`;
     bindEvents();
     const statusSelect = document.querySelector("#member-form select[name='status']");
     const sourceSelect = document.querySelector("#member-form select[name='sourceHealth']");
@@ -526,7 +618,9 @@
       const target = document.querySelector("[data-modal-panel] button, [data-modal-panel] input");
       target?.focus();
     }
+    if (state.tourOpen) document.querySelector(".demo-tour-panel")?.focus();
     fitPartyNames();
+    window.requestAnimationFrame(syncTourTarget);
   }
 
   function bindEvents() {
@@ -547,6 +641,33 @@
       state.resetArmed = false;
       const resetButton = document.querySelector('[data-action="reset-demo"]');
       if (resetButton) resetButton.textContent = "Reset demo";
+    }
+    if (action === "open-tour") {
+      state.drawer = null;
+      state.tourOpen = true;
+      state.tourStep = 0;
+      lastTourTarget = "";
+      render();
+      announce("Public demo tour opened.");
+      return;
+    }
+    if (action === "close-tour") {
+      closeTour();
+      return;
+    }
+    if (action === "tour-back") {
+      state.tourStep = Math.max(0, state.tourStep - 1);
+      render();
+      return;
+    }
+    if (action === "tour-next") {
+      if (state.tourStep >= TOUR_STEPS.length - 1) {
+        closeTour("Tour complete. This fictional demo is ready to explore.");
+      } else {
+        state.tourStep += 1;
+        render();
+      }
+      return;
     }
     if (["inspect-member", "inspect-quest", "edit-selected", "edit-member", "add-member"].includes(action)) {
       state.lastFocus = { action, id: control.dataset.id || "" };
@@ -737,6 +858,11 @@
   }
 
   document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && state.tourOpen) {
+      event.preventDefault();
+      closeTour();
+      return;
+    }
     if (event.key === "Escape" && state.drawer) {
       event.preventDefault();
       closeOverlay();

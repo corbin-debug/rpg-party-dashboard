@@ -2,13 +2,31 @@
 
 > Run AI workers, missions, tools, and human decisions from a local-first RPG command center.
 
+[![Live demo](https://img.shields.io/badge/live-demo-0d58cf?style=flat-square)](https://corbin-debug.github.io/rpg-party-dashboard/)
+[![Latest release](https://img.shields.io/github/v/release/corbin-debug/rpg-party-dashboard?style=flat-square)](https://github.com/corbin-debug/rpg-party-dashboard/releases/latest)
+[![MIT license](https://img.shields.io/badge/license-MIT-68f59a?style=flat-square)](LICENSE)
+[![Zero runtime dependencies](https://img.shields.io/badge/runtime_dependencies-0-ffd86a?style=flat-square)](package.json)
+[![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-live-7ee8ff?style=flat-square)](https://corbin-debug.github.io/rpg-party-dashboard/)
+[![Public safety test](https://img.shields.io/badge/public_safety-tested-f8fbff?style=flat-square)](scripts/validate-public-safety.mjs)
+
 See who is working, what needs a human decision, and which conversations are running low on context. Search, filter, inspect, edit, import, and export your party without living in a terminal.
 
 [Try the live demo](https://corbin-debug.github.io/rpg-party-dashboard/) | [Use this template](https://github.com/corbin-debug/rpg-party-dashboard/generate) | [Download the latest release](https://github.com/corbin-debug/rpg-party-dashboard/releases/latest)
 
 No account. No backend. No dependencies. No build step. Plain HTML, CSS, and JavaScript. Your edits stay in your browser.
 
+> **What you are seeing:** the hosted page is a fictional public demo. It does not automatically read OpenCode, Codex, Claude Code, or any private employee data. Use a starter preset today; the optional read-only local connector is the next major milestone.
+
+![RPG Party Dashboard V2.0.1 guided tour](assets/readme-tour.gif)
+
+<details>
+<summary>Prefer a still image?</summary>
+
 ![RPG Party Dashboard v2 command center](assets/screenshot.png)
+
+</details>
+
+If this saves you from living inside a wall of chat tabs, [star the repository](https://github.com/corbin-debug/rpg-party-dashboard) so other builders can find it.
 
 ## Start In Three Minutes
 
@@ -67,6 +85,8 @@ The included examples give you useful labels and structure without making fake i
 These are static starter configurations. They do not automatically read another application's activity. Update the file manually, customize the party in the browser, or connect the same fields to your own generated status data.
 
 See [`examples/README.md`](examples/README.md) for details.
+
+See the [public roadmap](ROADMAP.md) for the optional local connector, shareable party cards, and future theme packs.
 
 ## Why This Exists
 
@@ -164,3 +184,5 @@ npm test
 ## License
 
 MIT
+
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request, and use [SECURITY.md](SECURITY.md) for vulnerability reporting.

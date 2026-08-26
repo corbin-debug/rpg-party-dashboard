@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest a focused product improvement
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Start with the real user problem rather than the proposed code.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change
+      description: Explain the smallest useful version.
+    validations:
+      required: true
+  - type: dropdown
+    id: privacy
+    attributes:
+      label: Does this touch private or live data?
+      options:
+        - No
+        - Yes, local read-only data
+        - Yes, another data type
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add public-safe examples, screenshots, or related projects.
