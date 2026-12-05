@@ -28,6 +28,21 @@ No account. No backend. No dependencies. No build step. Plain HTML, CSS, and Jav
 
 If this saves you from living inside a wall of chat tabs, [star the repository](https://github.com/corbin-debug/rpg-party-dashboard) so other builders can find it.
 
+## The Real Thing: Kingdom of Corbino
+
+This project is the public, open-source cousin of the private dashboard its creator, Corbin Chivers, uses every day to run his own AI team. He calls that board the **Kingdom of Corbino**. Here it is on a busy morning, captured unedited on **December 5, 2026 at 8:15 a.m. (Vancouver time)**. Nothing is hidden or staged.
+
+![Kingdom of Corbino, Corbin Chivers' private AI team dashboard, on December 5, 2026 at 8:15 a.m. Vancouver time: 12 AI employees working, 223 on the roster, Release 168](showcase/kingdom-of-corbino-2026-12-05.png)
+
+- **12 AI employees working** at the moment of capture, out of **223** on the roster
+- Kingdom **Release 168** (v37.20.1), the brown "Lantern Hall" design
+- **Last 14 days (Nov 21 to Dec 5, 2026):** 401 hours of AI work time (every employee's working time added together) and 113 hours with at least one AI employee on the job. These are AI working hours, not a claim of hours saved.
+- Live memberships, balances, computers, the Battle Ring of employee cards and the Treasury are shown exactly as they were
+
+[Watch the 20-second clip of the live board](showcase/kingdom-of-corbino-2026-12-05.mp4) | [Full-size image](showcase/kingdom-of-corbino-2026-12-05.png) | [Showcase history](showcase/README.md)
+
+> The Kingdom reads Corbin's own private systems and is not part of this repository. The demo and template above use fictional sample data, so you can build your own party without connecting anything. Corbin shows business owners how he hires and runs AI employees at [Done by Command](https://donebycommand.com) and lists his other projects at [Chivers Ventures](https://chiversventures.com).
+
 ## Start In Three Minutes
 
 ### 1. Get your own copy
