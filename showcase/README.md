@@ -10,11 +10,11 @@ A new capture is added when the team is busy. Older captures stay for the record
 
 ![Corbin Chivers' live AI team dashboard on December 5, 2026](kingdom-of-corbino-2026-12-05.png)
 
-| Working at capture | On the roster | AI work time, 14 days | Hours with someone on the job | Dashboard version |
-| :---: | :---: | :---: | :---: | :---: |
-| **12** | **223** | **401 h** | **113 h** | Release 168 |
+| 12 | 223 | 401&nbsp;h | 113&nbsp;h |
+| :---: | :---: | :---: | :---: |
+| working | on the roster | AI work time, 14 days | with someone on the job |
 
-[Still image, 3840×2160 PNG](kingdom-of-corbino-2026-12-05.png) · [20-second clip, MP4](kingdom-of-corbino-2026-12-05.mp4) · 14 days = Nov 21 to Dec 5, 2026
+[Still image, 3840×2160 PNG](kingdom-of-corbino-2026-12-05.png) · [20-second clip, MP4](kingdom-of-corbino-2026-12-05.mp4) · Dashboard release 168 · 14 days = Nov 21 to Dec 5, 2026
 
 ---
 

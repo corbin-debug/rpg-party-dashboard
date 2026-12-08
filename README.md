@@ -37,9 +37,9 @@ This is that dashboard on a busy morning, captured unedited on **December 5, 202
 
 ![Corbin Chivers' live AI team dashboard on December 5, 2026: 12 AI employees working, 223 on the roster](showcase/kingdom-of-corbino-2026-12-05.png)
 
-| Working at capture | AI employees on the roster | AI work time, last 14 days | Hours with someone on the job |
+| 12 | 223 | 401&nbsp;h | 113&nbsp;h |
 | :---: | :---: | :---: | :---: |
-| **12** | **223** | **401 h** | **113 h** |
+| AI employees working | on the roster | AI work time, last 14 days | with someone on the job |
 
 ▶ [Watch the 20-second clip](showcase/kingdom-of-corbino-2026-12-05.mp4) · [Full-size image](showcase/kingdom-of-corbino-2026-12-05.png) · [Every capture](showcase/README.md)
 
