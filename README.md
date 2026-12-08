@@ -28,20 +28,25 @@ No account. No backend. No dependencies. No build step. Plain HTML, CSS, and Jav
 
 If this saves you from living inside a wall of chat tabs, [star the repository](https://github.com/corbin-debug/rpg-party-dashboard) so other builders can find it.
 
-## The Real Thing: Kingdom of Corbino
+<!-- showcase:start -->
+## Proven on a Real AI Team
 
-This project is the public, open-source cousin of the private dashboard its creator, Corbin Chivers, uses every day to run his own AI team. He calls that board the **Kingdom of Corbino**. Here it is on a busy morning, captured unedited on **December 5, 2026 at 8:15 a.m. (Vancouver time)**. Nothing is hidden or staged.
+RPG Party Dashboard is the open-source edition of the command center Corbin Chivers uses to run his businesses with AI employees. His private version tracks every AI employee he has hired: who is working right now, who needs a decision from him, what each AI subscription and wallet has left, and how many hours the team put in.
 
-![Kingdom of Corbino, Corbin Chivers' private AI team dashboard, on December 5, 2026 at 8:15 a.m. Vancouver time: 12 AI employees working, 223 on the roster, Release 168](showcase/kingdom-of-corbino-2026-12-05.png)
+This is that dashboard on a busy morning, captured unedited on **December 5, 2026 at 8:15 a.m. (Vancouver time)**. Nothing staged, nothing hidden.
 
-- **12 AI employees working** at the moment of capture, out of **223** on the roster
-- Kingdom **Release 168** (v37.20.1), the brown "Lantern Hall" design
-- **Last 14 days (Nov 21 to Dec 5, 2026):** 401 hours of AI work time (every employee's working time added together) and 113 hours with at least one AI employee on the job. These are AI working hours, not a claim of hours saved.
-- Live memberships, balances, computers, the Battle Ring of employee cards and the Treasury are shown exactly as they were
+![Corbin Chivers' live AI team dashboard on December 5, 2026: 12 AI employees working, 223 on the roster](showcase/kingdom-of-corbino-2026-12-05.png)
 
-[Watch the 20-second clip of the live board](showcase/kingdom-of-corbino-2026-12-05.mp4) | [Full-size image](showcase/kingdom-of-corbino-2026-12-05.png) | [Showcase history](showcase/README.md)
+| Working at capture | AI employees on the roster | AI work time, last 14 days | Hours with someone on the job |
+| :---: | :---: | :---: | :---: |
+| **12** | **223** | **401 h** | **113 h** |
 
-> The Kingdom reads Corbin's own private systems and is not part of this repository. The demo and template above use fictional sample data, so you can build your own party without connecting anything. Corbin shows business owners how he hires and runs AI employees at [Done by Command](https://donebycommand.com) and lists his other projects at [Chivers Ventures](https://chiversventures.com).
+▶ [Watch the 20-second clip](showcase/kingdom-of-corbino-2026-12-05.mp4) · [Full-size image](showcase/kingdom-of-corbino-2026-12-05.png) · [Every capture](showcase/README.md)
+
+<sub>Last 14 days: Nov 21 to Dec 5, 2026. AI work time adds up every AI employee's working time. It measures work done, not hours saved.</sub>
+
+> The private dashboard reads Corbin's own business systems, so it isn't part of this repository. The template above runs on fictional sample data, so you can stand up your own AI team dashboard in minutes without connecting anything. Corbin teaches business owners how to hire and manage AI employees at [Done by Command](https://donebycommand.com). More of his ventures: [Chivers Ventures](https://chiversventures.com).
+<!-- showcase:end -->
 
 ## Start In Three Minutes
 

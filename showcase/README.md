@@ -1,21 +1,23 @@
-# Kingdom of Corbino Showcase
+# Live Dashboard Captures
 
-Real, unedited captures of the Kingdom of Corbino, the private AI team dashboard that Corbin Chivers runs his businesses from. The public RPG Party Dashboard in this repository is its open-source cousin and uses fictional sample data.
+Unedited captures of the private AI team dashboard Corbin Chivers runs his businesses from. RPG Party Dashboard, in this repository, is its open-source edition and runs on fictional sample data.
 
-Each capture is taken while the board is busy and is added here with its date. Older captures stay for history.
+A new capture is added when the team is busy. Older captures stay for the record, newest first.
 
-## December 5, 2026, 8:15 a.m. (Vancouver time)
+<!-- captures: newest first -->
 
-![Kingdom of Corbino on December 5, 2026](kingdom-of-corbino-2026-12-05.png)
+## December 5, 2026 · 8:15 a.m. (Vancouver time)
 
-| | |
-| --- | --- |
-| Kingdom release | Release 168 (v37.20.1), brown "Lantern Hall" design |
-| Working at capture | 12 AI employees |
-| On the roster | 223 AI employees |
-| Last 14 days (Nov 21 to Dec 5) | 401 hours of AI work time (every employee's time added together); 113 hours with at least one employee working |
-| Files | [Still, 3840x2160 PNG](kingdom-of-corbino-2026-12-05.png) and [20-second clip, MP4](kingdom-of-corbino-2026-12-05.mp4) |
+![Corbin Chivers' live AI team dashboard on December 5, 2026](kingdom-of-corbino-2026-12-05.png)
 
-AI work time counts how long the AI employees were working. It is not a claim of hours saved.
+| Working at capture | On the roster | AI work time, 14 days | Hours with someone on the job | Dashboard version |
+| :---: | :---: | :---: | :---: | :---: |
+| **12** | **223** | **401 h** | **113 h** | Release 168 |
 
-Every capture is checked before it goes public. The board shows Corbin's own employees, memberships and balances, and captures are reviewed so that no client names, addresses, emails or phone numbers appear.
+[Still image, 3840×2160 PNG](kingdom-of-corbino-2026-12-05.png) · [20-second clip, MP4](kingdom-of-corbino-2026-12-05.mp4) · 14 days = Nov 21 to Dec 5, 2026
+
+---
+
+AI work time adds up every AI employee's working time. It measures work done, not hours saved.
+
+Every capture is reviewed before it is published. It shows Corbin's own AI employees, subscriptions and balances, and never client names, addresses, emails or phone numbers.
