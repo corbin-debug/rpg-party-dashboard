@@ -44,7 +44,13 @@ if (hits.length) {
   process.exit(1);
 }
 
-const indexHtml = await fs.readFile(path.join(root, "index.html"), "utf8");
+// V2 keeps its existing site analytics. The new V3 landing page works offline.
+const indexHtml = await fs.readFile(path.join(root, "v2.html"), "utf8");
+const demo = await fs.readFile(path.join(root, "index.html"), "utf8");
+if (!demo.includes("connect-src 'none'") || !demo.includes("form-action 'none'") ||
+    /<script\b[^>]*\bsrc\s*=|<iframe\b|\bfetch\s*\(|XMLHttpRequest|new WebSocket|sendBeacon|cloudflareinsights\.com/i.test(demo)) {
+  throw new Error("The V3 demo must keep its data in the browser.");
+}
 const analyticsBeaconCount = (indexHtml.match(/static\.cloudflareinsights\.com\/beacon\.min\.js/g) || []).length;
 if (analyticsBeaconCount !== 1) {
   console.error(JSON.stringify({ ok: false, issue: "Expected exactly one Cloudflare Web Analytics script.", analyticsBeaconCount }, null, 2));
