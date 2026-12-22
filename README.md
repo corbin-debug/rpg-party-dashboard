@@ -29,23 +29,17 @@ No account. No backend. No dependencies. No build step. Plain HTML, CSS, and Jav
 If this saves you from living inside a wall of chat tabs, [star the repository](https://github.com/corbin-debug/rpg-party-dashboard) so other builders can find it.
 
 <!-- showcase:start -->
-## Proven on a Real AI Team
+## Try a decision with a fictional team
 
-RPG Party Dashboard is the open-source edition of the command center Corbin Chivers uses to run his businesses with AI employees. His private version tracks every AI employee he has hired: who is working right now, who needs a decision from him, what each AI subscription and wallet has left, and how many hours the team put in.
+The animator has a question. The camera crew is working. The quality lead is waiting. These cards show one example of how Kingdom of Corbino, the private dashboard that inspired RPG Party, groups the team.
 
-This is that dashboard on a busy morning, captured unedited on **December 5, 2026 at 8:15 a.m. (Vancouver time)**. Nothing staged, nothing hidden.
+![A fictional studio team with working, waiting and question indicators](showcase/studio-team.webp)
 
-![Corbin Chivers' live AI team dashboard on December 5, 2026: 12 AI employees working, 223 on the roster](showcase/kingdom-of-corbino-2026-12-05.png)
+The [interactive V3 demo](https://corbin-debug.github.io/rpg-party-dashboard/) has its own sample team. Choose **Needs you**, open **Lyra** and pick a headline. Open **Activity** to find the result. Your choice stays in this browser.
 
-| 12 | 223 | 401&nbsp;h | 113&nbsp;h |
-| :---: | :---: | :---: | :---: |
-| AI employees working | on the roster | AI work time, last 14 days | with someone on the job |
+[Watch the 18-second phone walkthrough](showcase/party-v3.mp4) · [See the team cards](showcase/studio-team.webp)
 
-▶ [Watch the 20-second clip](showcase/kingdom-of-corbino-2026-12-05.mp4) · [Full-size image](showcase/kingdom-of-corbino-2026-12-05.png) · [Every capture](showcase/README.md)
-
-<sub>Last 14 days: Nov 21 to Dec 5, 2026. AI work time adds up every AI employee's working time. It measures work done, not hours saved.</sub>
-
-> The private dashboard reads Corbin's own business systems, so it isn't part of this repository. The template above runs on fictional sample data, so you can stand up your own AI team dashboard in minutes without connecting anything. Corbin teaches business owners how to hire and manage AI employees at [Done by Command](https://donebycommand.com). More of his ventures: [Chivers Ventures](https://chiversventures.com).
+All names and activity in these examples are fictional. No private accounts, client records or live connections are needed.
 <!-- showcase:end -->
 
 ## Start In Three Minutes

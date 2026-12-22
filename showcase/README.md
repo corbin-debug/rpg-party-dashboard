@@ -1,23 +1,11 @@
-# Live Dashboard Captures
+# Fictional team examples
 
-Unedited captures of the private AI team dashboard Corbin Chivers runs his businesses from. RPG Party Dashboard, in this repository, is its open-source edition and runs on fictional sample data.
+The animator has a question. The camera crew is working. The quality lead is waiting. These cards show one example of how Kingdom of Corbino, the private dashboard that inspired RPG Party, groups the team.
 
-A new capture is added when the team is busy. Older captures stay for the record, newest first.
+![A fictional studio team with working, waiting and question indicators](studio-team.webp)
 
-<!-- captures: newest first -->
+The [interactive V3 demo](https://corbin-debug.github.io/rpg-party-dashboard/) has its own sample team. Choose **Needs you**, open **Lyra** and pick a headline. Open **Activity** to find the result. Your choice stays in this browser.
 
-## December 5, 2026 · 8:15 a.m. (Vancouver time)
+[Watch the 18-second phone walkthrough](party-v3.mp4) · [See the team cards](studio-team.webp)
 
-![Corbin Chivers' live AI team dashboard on December 5, 2026](kingdom-of-corbino-2026-12-05.png)
-
-| 12 | 223 | 401&nbsp;h | 113&nbsp;h |
-| :---: | :---: | :---: | :---: |
-| working | on the roster | AI work time, 14 days | with someone on the job |
-
-[Still image, 3840×2160 PNG](kingdom-of-corbino-2026-12-05.png) · [20-second clip, MP4](kingdom-of-corbino-2026-12-05.mp4) · Dashboard release 168 · 14 days = Nov 21 to Dec 5, 2026
-
----
-
-AI work time adds up every AI employee's working time. It measures work done, not hours saved.
-
-Every capture is reviewed before it is published. It shows Corbin's own AI employees, subscriptions and balances, and never client names, addresses, emails or phone numbers.
+All names and activity in these examples are fictional. No private accounts, client records or live connections are needed.
